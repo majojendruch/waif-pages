@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="waif logo">
-  <rect width="120" height="120" fill="#111111"/>
-  <polyline points="26,50 42,88 59,59 76,88 90,53" fill="none" stroke="#ffffff"
-    stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M92 18 Q92 30 104 30 Q92 30 92 42 Q92 30 80 30 Q92 30 92 18 Z" fill="#b8b8b8"/>
-</svg>
